@@ -115,7 +115,7 @@ private func createNewSafeHelloSession() {
         SafeHelloClient.shared.createMeeting(senderId: hostUserId, receiverId: participantId, completion: { result in // 2
             do {
                 let event = try result.get()
-                print(">>> Event Id: \(event.id)”) // 3
+                print(">>> Event Id: \(event.id)") // 3
                 self.config = makeConfig(userId: hostUserId, eventId: event.id) // 4
             } catch {
                 print(">>> An error has ocurred while creating event")
