@@ -85,7 +85,7 @@ Struct ContentView: View { 
     ....
     @State private var config: Config?
     private static let hostUserId = "host-id"
-    private static let participantId = “participant-id" 
+    private static let participantId = "participant-id"
     ....
 }
 ```
