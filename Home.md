@@ -4,7 +4,7 @@ The Safehello sdk enables you to add SafeHello functionality to your application
 
 Next Steps
 * [[Features]]
-* [[Install]]
+* [[Getting Started]]
 * [[Architecture]]
 * [[Samples]]
 * [[Use Cases]]
