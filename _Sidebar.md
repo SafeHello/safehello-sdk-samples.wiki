@@ -1,1 +1,1 @@
-[[Home|SafeHello-Software-Development-Kit]]
+[[Home]]
