@@ -2,9 +2,9 @@
 
 ### /auth/tokens [post]
 
-###/events [get] event[]
+### /events [get] event[]
 
-###/events/{id} [get]
+### /events/{id} [get]
 
 ### /events [post]
 
