@@ -1,4 +1,4 @@
-Steps to integrate
+### Steps to integrate
 1. Get an API key from the developer portal. https://sdk.prod.safehello.com/
 1. Install the safehello npm package in your node application. Add code to configure your api token.
 1. Create an endpoint in your server application to create an event, add users, and generate the ephemeral tokens for your mobile clients. Sample code in Sample/NodeJS
