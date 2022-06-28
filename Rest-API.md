@@ -1,13 +1,23 @@
 
 
-### /auth/tokens [post]
+##### /auth/tokens [post]
 
-### /events [get] event[]
+##### /events [get] event[]
 
-### /events/{id} [get]
+##### /events/{id} [get]
 
-### /events [post]
+##### /events [post]
 
-### /events/{id}/receivers [post]
+##### /events/{id}/receivers [post]
 
-### /users [delete]
+##### /users [delete]
+
+
+```graph TD
+    A[Christmas] -->|Get money| B(Go shopping)
+    B --> C{Let me think}
+    C -->|One| D[Laptop]
+    C -->|Two| E[iPhone]
+    C -->|Three| F[fa:fa-car Car]
+```
+  
