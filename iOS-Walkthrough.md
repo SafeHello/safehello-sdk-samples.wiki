@@ -32,6 +32,12 @@ The first thing we need to do is to add the SafeHello SDK to our project, to do 
 
 3. Kept the app target that should include the SafeHelloSDK product.
 
+<p align="center">
+    <kbd>
+       <img src="https://user-images.githubusercontent.com/3711121/176284289-4d112042-5770-42f1-97d8-9e2948312a8f.gif">
+    </kbd>
+</p>
+
 Note: For other installation instructions follow the steps described [here](https://github.com/HopCommunity/safehello-ios-binary-sdk.git).
 
 ## Import and Connect to SafeHelloSDK
