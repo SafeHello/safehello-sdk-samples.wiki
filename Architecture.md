@@ -6,10 +6,4 @@ The SafeHello services have been architected for high availability, low latency,
 Figure 1
 
 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
+[![](https://mermaid.ink/img/pako:eNpVjk0KwjAQha9S3rq9QATBtp5Al7MZOqMNmqTEZFFK724s_uCs3sf7eMyCIYjC4Bp5GqtzvyNfbXdomn37R92X2kI_s9sINZxGx1bK2vLqCGlUpwRTonC8EcivxcuTcNKj2BQizIXvD63BOYXT7AeYFLN-pN5y-cy9rfUJJxUzzw)](https://mermaid.live/edit#pako:eNpVjk0KwjAQha9S3rq9QATBtp5Al7MZOqMNmqTEZFFK724s_uCs3sf7eMyCIYjC4Bp5GqtzvyNfbXdomn37R92X2kI_s9sINZxGx1bK2vLqCGlUpwRTonC8EcivxcuTcNKj2BQizIXvD63BOYXT7AeYFLN-pN5y-cy9rfUJJxUzzw)
