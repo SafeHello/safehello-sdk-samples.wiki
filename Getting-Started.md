@@ -11,4 +11,15 @@
 ### Generate Ephermeral client token
 How to Authenticate your mobile clients.
 The server api utilizes a key that you want to keep secret, this is used to authenticate with our APIs.  An ephemeral key is generated for each  mobile device so that they can authenticate with our client side APIs. 
-![SafeHello API Auth ](https://user-images.githubusercontent.com/114692/176267362-45072159-7387-46ae-a873-c9400b449220.png)
+
+<!--
+`sequenceDiagram`
+`title SafeHello Mobile Token Creation`
+`Mobile App->>Server App:Token Request`
+`Server App->>SafeHello Rest API:Authenticate`
+`SafeHello Rest API->>Server App:Tokens`
+`Server App->>Mobile App: Token Response`
+`Mobile App->>SafeHello Mobile Stream:connect`
+`SafeHello Mobile Stream->>Mobile App :Event Streaming Starts`
+-->
+![SafeHello API Auth ](https://mermaid.ink/img/pako:eNptkUFOAzEMRa8SeV0ukEWlEVSCBRLqsMzGJG6JOnGGxKmEqt4dj5hSOqBsHPvp-__kBD4HAguVPhqxp4eI-4LJsUQZyPS4o0cahmye81vUxms-EJv7Qigxs-O53Y3j3XrdUzlSmS72m9tOqlUcXycT9iO61aHpXp5s1-SddKdHIaX_AP-I14Xq1Yk1l-11zFxp6XKZqReNk6zPzOTl9_ob4GaHsZujGp5HkfdaYRE1NR1YQaKSMAZ92pNjYxxowEQOrJYBy8GB47NybQyaeROi5AJ2h0OlFWCT3H-yByul0QWa_2amzl9OuZ4V)
