@@ -6,6 +6,7 @@ This tutorial will show you how to integrate SafeHello SDK into your iOS Applica
 
 Go ahead and [download](https://github.com/HopCommunity/safehello-ios-sdk-samples/tree/main/iOS) the starter material, which already provided the UI and server-side component, as we’re only interested in the SafeHello integration. 
 
+### Client Side
 Let’s review the basic UI setup defined in the starter project (Go to the downloaded project, `basic-integration -> starter`, you can open the project in the `final` subfolder if you want to peek at the final result). Run the app on your device or simulator.
 
 <p align="center">
@@ -16,11 +17,25 @@ Let’s review the basic UI setup defined in the starter project (Go to the down
 
 So far is a simple UI that contains two buttons (none of them, perform any action yet).
 
-The downloaded material also contains a `server` folder, which is a simple backend implementation that communicates with SafeHello Server to generate SafeHello Tokens. To run the server, we need to install Vapor, and in the server folder run the following command:
+### Server Side
+
+The server component can be accessed in two ways:
+
+**1. Docker**
 
 ```bash
-$ vapor build & vapor run
+$ docker run -d -p 80:8080 -e TOKEN='YOUR_API_KEY' safehello/getting-started-server:1.0
 ```
+
+**2. Build and run from source code**
+
+The downloaded material also contains a `server` folder, which is a simple backend implementation that communicates with SafeHello Server to generate SafeHello Tokens. To run the server, we need to install [Vapor](https://docs.vapor.codes/), and in the server folder run the following command:
+
+```bash
+$ export TOKEN='YOUR_API_KEY' & vapor build & vapor run
+```
+
+**Note:** Contact SafeHello Technical Support to receive an API Token
 
 ## Install SafeHello into your project using SPM
 
