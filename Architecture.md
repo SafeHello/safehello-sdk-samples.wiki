@@ -1,4 +1,3 @@
-# Architecture
 The SafeHello services have been architected for high availability, low latency, and scalability. The SDK consists of lightweight libraries to be installed in your client applications, iOS and Android. There is a server package available for NodeJS. Finally, a set of APIS that are utilized by both the client and server applications. The services are a set of rest and web-socket endpoints that work with the mobile libraries to deliver a cohesive end user workflow. Our datastores are highly scalable and geo-redundant to deliver a reliable service that you can count on in your application.
 <img width="1040" alt="SDK-Overview" src="https://user-images.githubusercontent.com/114692/176266072-f8237cf3-8f40-45e0-b24a-5c58e3573b0b.png">
 _Figure 1_
