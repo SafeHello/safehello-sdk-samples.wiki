@@ -31,8 +31,8 @@ curl --location --request POST 'https://api.meet.safehello.com/auth/tokens' \
 | token   |  string    | This is case sensitive. Do not change the casing of this value.       |
 
 ## Example Response
-`
+```
 {
-"token": "01G7D3CGH26T2EHDPW5YKDFFJX"
+  "token": "01G7D3CGH26T2EHDPW5YKDFFJX"
 }
-`
+```
