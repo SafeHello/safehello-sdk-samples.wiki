@@ -1,4 +1,4 @@
-#Create Token for client
+# Create Token for client
 ***
 Creates an ephemeral token that can be used by a single client within the scope of the customer account.
 
