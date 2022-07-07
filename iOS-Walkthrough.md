@@ -4,7 +4,7 @@ This tutorial will show you how to integrate SafeHello SDK into your iOS Applica
 
 ## Getting Started
 
-Go ahead and [download](https://github.com/HopCommunity/safehello-ios-sdk-samples/tree/main/iOS) the starter material, which already provided the UI and server-side component, as we’re only interested in the SafeHello integration. 
+Go ahead and [download](https://github.com/SafeHello/safehello-ios-sdk-samples/tree/main/iOS) the starter material, which already provided the UI and server-side component, as we’re only interested in the SafeHello integration. 
 
 ### Client Side
 Let’s review the basic UI setup defined in the starter project (Go to the downloaded project, `basic-integration -> starter`, you can open the project in the `final` subfolder if you want to peek at the final result). Run the app on your device or simulator.
@@ -41,7 +41,7 @@ $ export TOKEN='YOUR_API_KEY' & vapor build & vapor run
 
 The first thing we need to do is to add the SafeHello SDK to our project, to do that, let’s follow the following steps:
 
-1. In Xcode, select from the menu File > Add Packages… and enter https://github.com/HopCommunity/safehello-ios-binary-sdk.git as the package URL.
+1. In Xcode, select from the menu File > Add Packages… and enter https://github.com/SafeHello/safehello-ios-binary-sdk.git as the package URL.
 
 2. Select the latest version from our release page.
 
@@ -53,7 +53,7 @@ The first thing we need to do is to add the SafeHello SDK to our project, to do 
     </kbd>
 </p>
 
-Note: For other installation instructions follow the steps described [here](https://github.com/HopCommunity/safehello-ios-binary-sdk.git).
+Note: For other installation instructions follow the steps described [here](https://github.com/SafeHello/safehello-ios-binary-sdk.git).
 
 ## Import and Connect to SafeHelloSDK
 
