@@ -9,4 +9,4 @@ Samples for each platform are located in this repository. Each in a subdirectory
 ***
 
 ### Next Steps
-[[Use Cases]]
+[[Getting Started]]
