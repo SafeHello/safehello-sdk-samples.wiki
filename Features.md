@@ -10,5 +10,5 @@
 ***
 
 ### Next Steps
-[[Samples]]
+[[Architecture]]
 
