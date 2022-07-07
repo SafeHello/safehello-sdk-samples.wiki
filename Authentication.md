@@ -1,7 +1,6 @@
-# Create Token for client
-***
-Creates an ephemeral token that can be used by a single client within the scope of the customer account.
+# Create token for user
 
+Creates an ephemeral token that can be used by a user within the scope of the customer account (project).
 
 ## Authentication
 
@@ -12,9 +11,9 @@ Requires customer global API token
 [POST] /auth/tokens
 
 ## Request Object
-| Field         | Type          | Description |
-| ------------- | ------------- | ----------- |
-| userId.       | string  | The user identification that will be used to reference that client in subsequent calls using the return value. This must be a unique identifier within the customer system. There are no requirements on the type of id used. It could be a UUID, GUID, Email, integer. As long as it can serialize into a string it will work.   |
+| Field   | Type    | Description |
+| ------- | ------- | ----------- |
+| userId  | string  | The user identification that will be used to reference that user in subsequent calls using the return value. This must be a unique identifier within the customer system. There are no requirements on the type of id used. It could be a UUID, GUID, Email, integer. As long as it can serialize into a string it will work.   |
 
 ## Example Request 
 
@@ -24,9 +23,9 @@ Requires customer global API token
 }
 `
 ## Response Object
-| Field         | Type          | Description |
-| ------------- | ------------- | ----------- |
-| token         |  string       | This is case sensitive. Do not change the casing of this value.       |
+| Field   | Type       | Description |
+| ------- | ---------- | ----------- |
+| token   |  string    | This is case sensitive. Do not change the casing of this value.       |
 
 ## Example Response
 `
@@ -34,4 +33,3 @@ Requires customer global API token
 "token": "01G7D3CGH26T2EHDPW5YKDFFJX"
 }
 `
-
