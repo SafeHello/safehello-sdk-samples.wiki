@@ -1,8 +1,8 @@
 # Rest API
 
-[[ Authentication ]]
-[[ Events ]]
-[[ Users ]]
+- [[ Authentication ]]
+- [[ Events ]]
+- [[ Users ]]
 
 ##### /auth/tokens [post]
 
