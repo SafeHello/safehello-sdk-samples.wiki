@@ -11,7 +11,7 @@ Requires customer global API token
 
 [POST] /auth/tokens
 
-## Request Form Data
+## Request Object
 | Field         | Type          | Description |
 | ------------- | ------------- | ----------- |
 | userId.       | string  | The user identification that will be used to reference that client in subsequent calls using the return value. This must be a unique identifier within the customer system. There are no requirements on the type of id used. It could be a UUID, GUID, Email, integer. As long as it can serialize into a string it will work.   |
@@ -24,7 +24,6 @@ Requires customer global API token
 }
 `
 ## Response Object
-## Request Form Data
 | Field         | Type          | Description |
 | ------------- | ------------- | ----------- |
 | token         |  string       | This is case sensitive. Do not change the casing of this value.       |
