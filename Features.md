@@ -5,3 +5,10 @@
 * SafeMark - Safe Mark is a screen that allows both parties to draw a series of marks on their touch screen.  When both are done, they can confirm to make sure the person they are talking to is the person that was connected with online.
 
 * Location Sharing - Not yet released. 
+
+
+***
+
+### Next Steps
+[[Samples]]
+
