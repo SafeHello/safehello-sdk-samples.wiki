@@ -23,3 +23,7 @@ The server api utilizes a key that you want to keep secret, this is used to auth
 `SafeHello Mobile Stream->>Mobile App :Event Streaming Starts`
 -->
 ![SafeHello API Auth ](https://mermaid.ink/img/pako:eNptkUFOAzEMRa8SeV0ukEWlEVSCBRLqsMzGJG6JOnGGxKmEqt4dj5hSOqBsHPvp-__kBD4HAguVPhqxp4eI-4LJsUQZyPS4o0cahmye81vUxms-EJv7Qigxs-O53Y3j3XrdUzlSmS72m9tOqlUcXycT9iO61aHpXp5s1-SddKdHIaX_AP-I14Xq1Yk1l-11zFxp6XKZqReNk6zPzOTl9_ob4GaHsZujGp5HkfdaYRE1NR1YQaKSMAZ92pNjYxxowEQOrJYBy8GB47NybQyaeROi5AJ2h0OlFWCT3H-yByul0QWa_2amzl9OuZ4V)
+
+***
+### Next Steps
+[[Use Cases]]
