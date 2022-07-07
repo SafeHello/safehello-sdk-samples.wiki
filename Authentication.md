@@ -12,6 +12,10 @@ Requires customer global API token
 [POST] /auth/tokens
 
 ## Request Form Data
+| Field         | Type          | Description |
+| ------------- | ------------- | ----------- |
+| Content Cell  | Content Cell  |             |
+| Content Cell  | Content Cell  |             |
 
 ## Example Request 
 
