@@ -1,7 +1,3 @@
-
-
-
-/events [get] event[]
 /events/{id} [get] *
 /events [post] *
 /events/{id}/receivers [post]
@@ -38,7 +34,8 @@ Requires customer global API token or a user token
 
 
 ## Example Response
-```[
+```
+[
     {
         "id": "01G1A3DAS9V5SQ222E25Y4JCHM",
         "status": "created"
