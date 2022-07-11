@@ -79,14 +79,25 @@ Requires customer global API token or a user token
 
 ## Example Response
 ```
-[
-    {
-        "id": "01G1A3DAS9V5SQ222E25Y4JCHM",
-        "status": "created"
-    },
-    {
-        "id": "01G1A3F3M1WXB9A2J42H265D4H",
-        "status": "created"
-    }
-]
+{
+    "id": "01G7QMQMQB875443W0PRWJJY0V",
+    "senderId": "banderon1@gmail.com",
+    "projectId": "safe-hello",
+    "status": "created",
+    "primaryColor": [
+        2,
+        128,
+        129,
+        1
+    ],
+    "secondaryColor": [
+        96,
+        209,
+        133,
+        1
+    ],
+    "code": "830-754",
+    "created": "2022-07-11T22:05:32.779Z",
+    "updated": "2022-07-11T22:05:32.779Z"
+}
 ```
