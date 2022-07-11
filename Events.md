@@ -47,4 +47,5 @@ Requires customer global API token or a user token
         "id": "01G1A3F3M1WXB9A2J42H265D4H",
         "status": "created"
     }
-]```
+]
+```
