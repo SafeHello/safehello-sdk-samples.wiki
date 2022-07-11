@@ -81,8 +81,8 @@ Requires customer global API token or a user token
 ```
 {
     "id": "01G7QMQMQB875443W0PRWJJY0V",
-    "senderId": "banderon1@gmail.com",
-    "projectId": "safe-hello",
+    "senderId": "ff9717e1-2fe6-40b0-b0e6-7e7e196e2af3",
+    "projectId": "customerId",
     "status": "created",
     "primaryColor": [
         2,
