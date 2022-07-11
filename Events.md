@@ -6,39 +6,38 @@
 /events [post] *
 /events/{id}/receivers [post]
 
-# Create Token for client
+# Get Events
 ***
-Creates an ephemeral token that can be used by a single client within the scope of the customer account.
-
+Gets events for the given context. Current User or Current Account.
 
 ## Authentication
 
-Requires customer global API token
+Requires customer global API token or a user token
 
 ## URL
 
-[POST] /auth/tokens
+[GET] /events
 
 ## Request Object
 | Field         | Type          | Description |
 | ------------- | ------------- | ----------- |
-| userId.       | string  | The user identification that will be used to reference that client in subsequent calls using the return value. This must be a unique identifier within the customer system. There are no requirements on the type of id used. It could be a UUID, GUID, Email, integer. As long as it can serialize into a string it will work.   |
+| n/a    | n/a  | n/a |
 
 ## Example Request 
 
 `
 {
-    "userId": "3984fa16-db8e-4bc2-989e-a58409781e64"
-}
+    }
 `
 ## Response Object
 | Field         | Type          | Description |
 | ------------- | ------------- | ----------- |
-| token         |  string       | This is case sensitive. Do not change the casing of this value.       |
+| events        |  event array  | This is an array of event objects. |
 
 ## Example Response
 `
 {
-"token": "01G7D3CGH26T2EHDPW5YKDFFJX"
+
+
 }
 `
