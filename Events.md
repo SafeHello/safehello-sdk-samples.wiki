@@ -4,12 +4,16 @@
 Gets events for the given context. Current User or Current Account.
 
 ## Authentication
-
 Requires customer global API token or a user token
 
 ## URL
-
 [GET] /events
+
+## Results
+| Code | Description |
+| -----| ----------- |
+| 200 | Sucessful |
+| 401 | Authentication Error |
 
 ## Request Object
 | Field         | Type          | Description |
@@ -57,6 +61,12 @@ Requires customer global API token or a user token
 ## URL
 
 [GET] /event/{id}
+
+## Results
+| Code | Description |
+| -----| ----------- |
+| 200 | Sucessful |
+| 401 | Authentication Error |
 
 ## Request Object
 | Field         | Type          | Description |
@@ -114,6 +124,12 @@ Requires customer global API token
 ## URL
 
 [POST] /events
+
+## Results
+| Code | Description |
+| -----| ----------- |
+| 201 | Sucessfully Created Event |
+| 401 | Authentication Error |
 
 ## Request Object
 | Field         | Type          | Description |
@@ -177,7 +193,14 @@ Requires customer global API token
 
 ## URL
 
-[POST] /events
+[POST] /events/{event_id}/receivers
+
+## Results
+| Code | Description |
+| -----| ----------- |
+| 200 | Sucessful |
+| 401 | Authentication Error |
+
 
 ## Request Object
 | Field         | Type          | Description |
