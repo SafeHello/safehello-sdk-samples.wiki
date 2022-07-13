@@ -1,8 +1,8 @@
 # Rest API
 
-- [[ Authentication ]]
-- [[ Events ]]
-- [[ Users ]]
+- [[ Authentication|api-authentication ]]
+- [[ Events |api-events]]
+- [[ Users |api-users]]
 
 ***
 
