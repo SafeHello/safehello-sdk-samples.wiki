@@ -5,11 +5,10 @@ The Safehello sdk enables you to add SafeHello functionality to your application
 ### Table Of Contents
 1. [Features](#features)
 2. [Architecture](#Architecture)
-3. [[Samples|#Samples]]
-4. [[Getting Started|#Getting Started]]
-5. [[Use Cases|#Use Cases]]
-6. [[References|/#References]] 
-
+3. [Samples](#Samples)
+4. [Getting Started|#Getting Started)
+5. [Use Cases](#Use Cases)
+6. [References](#References) 
 
 #### Features
 
