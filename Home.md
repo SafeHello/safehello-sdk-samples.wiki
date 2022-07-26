@@ -9,3 +9,90 @@ The Safehello sdk enables you to add SafeHello functionality to your application
 4. [[Getting Started|4. Getting Started]]
 5. [[Use Cases|5. Use Cases]]
 6. [[References|6. References]] 
+
+
+#### Features
+
+* SafeLocation - Safe location helps two people meet at a designated location. Acting as an escrow for location sharing and displaying the meet location.
+
+* SafeSignal - Safe signal is used for both parties in a meet to display a color and unique code signal between both devices. It is used to identify each party member when meeting.
+
+* SafeMark - Safe Mark is a screen that allows both parties to draw a series of marks on their touch screen.  When both are done, they can confirm to make sure the person they are talking to is the person that was connected with online.
+
+* Location Sharing - Not yet released. 
+
+
+***
+
+#### Architecture
+ 
+The SafeHello services have been architected for high availability, low latency, and scalability. The SDK consists of lightweight libraries to be installed in your client applications, iOS and Android. There is a server package available for NodeJS. Finally, a set of APIS that are utilized by both the client and server applications. The services are a set of rest and web-socket endpoints that work with the mobile libraries to deliver a cohesive end user workflow. Our datastores are highly scalable and geo-redundant to deliver a reliable service that you can count on in your application.
+<img width="1040" alt="SDK-Overview" src="https://user-images.githubusercontent.com/114692/176266072-f8237cf3-8f40-45e0-b24a-5c58e3573b0b.png">
+_Figure 1_
+
+The diagram in figure 1, shows a typical system architecture for a mobile app that has a cloud backend and communicates with the SafeHello services.  The black boxes in the server and mobile clients represent the respective libraries/packages that contain the SafeHello SDK libraries to embed functionality into your application.
+
+### Authentication
+The initial handshake from the server to APIs is executed over an https endpoint using json as the serialization method.  Once that handshake is complete, your server application retrieves ephemeral tokens to be used by your mobile applications.  These tokens are created per user in your application.  Once those tokens are created and transferred to your mobile client. The mobile application can initialize the sdk library. These tokens are utilized to authenticate against the safehello Client Broker, via a websocket connection. All the peer to peer communication is executed over the websocket connections utilizing a json message protocol. See figure 1, for a graphical representation of the logical components.
+
+
+***
+
+#### Samples
+
+Samples for each platform are located in this repository. Each in a subdirectory under the samples folder.
+
+[[Server Walk through|3.0 server-walk-through]]
+
+[[iOS Walk through|3.1. ios-walkthrough]]
+
+[iOS mobile with swift server sample](https://github.com/HopCommunity/safehello-ios-sdk-samples/tree/main/iOS)
+
+[[Android Walk through|3.2. android-walkthrough]]
+
+
+***
+
+#### Getting Started
+### Steps to integrate
+1. Get an API key from the developer portal. https://sdk.prod.safehello.com/
+1. Install the safehello npm package in your node application. Add code to configure your api token.
+1. Create an endpoint in your server application to create an event, add users, and generate the ephemeral tokens for your mobile clients. Sample code in Sample/NodeJS
+1. Install the safehello sdsk package into your mobile application. 
+1. Call your server endpoint to retrieve the event ID, and ephemeral token.
+1. Wire up the XXXX class to initialize with the event id and ephemeral token.
+
+
+
+### Generate Ephermeral client token
+How to Authenticate your mobile clients.
+The server api utilizes a key that you want to keep secret, this is used to authenticate with our APIs.  An ephemeral key is generated for each  mobile device so that they can authenticate with our client side APIs. 
+
+<!--
+`sequenceDiagram`
+`title SafeHello Mobile Token Creation`
+`Mobile App->>Server App:Token Request`
+`Server App->>SafeHello Rest API:Authenticate`
+`SafeHello Rest API->>Server App:Tokens`
+`Server App->>Mobile App: Token Response`
+`Mobile App->>SafeHello Mobile Stream:connect`
+`SafeHello Mobile Stream->>Mobile App :Event Streaming Starts`
+-->
+![SafeHello API Auth ](https://mermaid.ink/img/pako:eNptkUFOAzEMRa8SeV0ukEWlEVSCBRLqsMzGJG6JOnGGxKmEqt4dj5hSOqBsHPvp-__kBD4HAguVPhqxp4eI-4LJsUQZyPS4o0cahmye81vUxms-EJv7Qigxs-O53Y3j3XrdUzlSmS72m9tOqlUcXycT9iO61aHpXp5s1-SddKdHIaX_AP-I14Xq1Yk1l-11zFxp6XKZqReNk6zPzOTl9_ob4GaHsZujGp5HkfdaYRE1NR1YQaKSMAZ92pNjYxxowEQOrJYBy8GB47NybQyaeROi5AJ2h0OlFWCT3H-yByul0QWa_2amzl9OuZ4V)
+
+***
+#### User Cases
+
+- person to person meeting.
+
+#### References
+
+### Language Specific Libraries
+* [[iOS]]
+* [[Android]]
+* [[NodeJS|6.3-NodeJS]]
+* [[Rest API|6.4-Rest-API-Overview]]
+* [[Attaining an API token|6.5 Attaining an Api token]]
+
+
+
