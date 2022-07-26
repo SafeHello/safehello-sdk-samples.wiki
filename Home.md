@@ -9,6 +9,7 @@ The Safehello sdk enables you to add SafeHello functionality to your application
 4. [Getting Started](#Getting-Started)
 5. [Use Cases](#Use-Cases)
 6. [References](#References) 
+7. [Glossary](#glossary)
 
 #### Features
 
