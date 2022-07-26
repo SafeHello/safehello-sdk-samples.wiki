@@ -79,6 +79,14 @@ The server api utilizes a key that you want to keep secret, this is used to auth
 -->
 ![SafeHello API Auth ](https://mermaid.ink/img/pako:eNptkUFOAzEMRa8SeV0ukEWlEVSCBRLqsMzGJG6JOnGGxKmEqt4dj5hSOqBsHPvp-__kBD4HAguVPhqxp4eI-4LJsUQZyPS4o0cahmye81vUxms-EJv7Qigxs-O53Y3j3XrdUzlSmS72m9tOqlUcXycT9iO61aHpXp5s1-SddKdHIaX_AP-I14Xq1Yk1l-11zFxp6XKZqReNk6zPzOTl9_ob4GaHsZujGp5HkfdaYRE1NR1YQaKSMAZ92pNjYxxowEQOrJYBy8GB47NybQyaeROi5AJ2h0OlFWCT3H-yByul0QWa_2amzl9OuZ4V)
 
+
+## Api Token
+
+In order to access the safe hello sdk, you will need an API Token. This is a global token for your account which will be used to generate ephemeral user tokens.  This token should be kept secret and never used from a client side application. It should only be used in your api code.
+
+## Generate an API Token
+Please email api-support@safehello.com to attain an api token. Please include your name, title, email, phone number and company name in that request.
+
 ***
 #### User Cases
 
