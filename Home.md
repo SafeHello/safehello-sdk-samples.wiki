@@ -55,7 +55,7 @@ Samples for each platform are located in this repository. Each in a subdirectory
 
 #### Getting Started
 ### Steps to integrate
-1. Get an API key from the developer portal. https://sdk.prod.safehello.com/
+1. Get an API key from [API Support](https://github.com/SafeHello/safehello-sdk-samples/wiki#api-token)
 1. Install the safehello npm package in your node application. Add code to configure your api token.
 1. Create an endpoint in your server application to create an event, add users, and generate the ephemeral tokens for your mobile clients. Sample code in Sample/NodeJS
 1. Install the safehello sdsk package into your mobile application. 
