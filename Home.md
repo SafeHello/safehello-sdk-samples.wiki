@@ -100,7 +100,6 @@ Please email api-support@safehello.com to attain an api token. Please include yo
 * [[Android]]
 * [[NodeJS|6.3-NodeJS]]
 * [[Rest API|6.4-Rest-API-Overview]]
-* [[Attaining an API token|6.5 Attaining an Api token]]
 
 
 #### Glossary
