@@ -98,7 +98,7 @@ Please email api-support@safehello.com to attain an api token. Please include yo
 ### Language Specific Libraries
 * [[iOS]]
 * [[Android]]
-* [[NodeJS|6.3-NodeJS]]
+* [[NodeJS|6.3-NodeJS-npm-package]]
 * [[Rest API|6.4-Rest-API-Overview]]
 
 
