@@ -13,15 +13,13 @@ The Safehello sdk enables you to add SafeHello functionality to your application
 
 #### Features
 
-* SafeLocation - Safe location helps two people meet at a designated location. Acting as an escrow for location sharing and displaying the meet location.
+* SafeSignal - SafeSignal is used for both parties in a meet to display a color and unique code signal between both devices. It is used to identify each party member when meeting.
 
-* SafeSignal - Safe signal is used for both parties in a meet to display a color and unique code signal between both devices. It is used to identify each party member when meeting.
+* SafeSketch - SafeSketch is a screen that allows both parties to draw a series of marks on their touch screen.  When both are done, they can confirm to make sure the person they are talking to is the person that was connected with online.
 
-* SafeMark - Safe Mark is a screen that allows both parties to draw a series of marks on their touch screen.  When both are done, they can confirm to make sure the person they are talking to is the person that was connected with online.
+* SafeWatch - SafeWatch allows each party in an event to share their location with a trusted 3rd party via a web page, so no need for the 3rd party to install an app on their device.
 
-* Location Sharing - Not yet released. 
-
-
+* SafeShare - SafeShare allows each party in an event to share information with the other parties. This can included location data, structured and unstructured data. i.e. selfie or payment information.
 ***
 
 #### Architecture
@@ -66,7 +64,7 @@ Samples for each platform are located in this repository. Each in a subdirectory
 
 
 
-### Generate Ephermeral client token
+### Generate Ephemeral client token
 How to Authenticate your mobile clients.
 The server api utilizes a key that you want to keep secret, this is used to authenticate with our APIs.  An ephemeral key is generated for each  mobile device so that they can authenticate with our client side APIs. 
 
